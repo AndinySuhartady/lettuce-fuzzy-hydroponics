@@ -1,0 +1,50 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Secrets and environment variables
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+
+# Backup notebooks
+*miaw*.ipynb
+
+# Compressed files
+*.zip
+*.rar
+*.7z
+
+# Reference papers
+referensi/
+
+# Previous evaluation version
+output/selada/evaluasi/
+
+# Notebook generation script
+buat_notebook.py
+
+# Dataset pending redistribution permission
+data/
