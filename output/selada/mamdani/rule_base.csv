@@ -1,0 +1,10 @@
+rule_id,ph,tds_ppm,consequent
+R01,Rendah,Rendah,Tinggi
+R02,Rendah,Sedang,Tinggi
+R03,Rendah,Tinggi,Sedang
+R04,Sedang,Rendah,Tinggi
+R05,Sedang,Sedang,Tinggi
+R06,Sedang,Tinggi,Sedang
+R07,Tinggi,Rendah,Tinggi
+R08,Tinggi,Sedang,Tinggi
+R09,Tinggi,Tinggi,Sedang

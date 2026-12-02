@@ -1,0 +1,3 @@
+row_position,split,ph,tds_ppm,plant_id,rule_base_status,index_ketidaksesuaian,kategori,inference_status,output_rendah,output_sedang,output_tinggi,ph_sesuai,tds_sesuai,y_true,y_score,y_pred,error_type,is_error,threshold_distance,absolute_threshold_distance,tds_boundary_distance,tds_nearest_boundary
+78,test,6.8,741,3,LITERATURE_SCENARIO_EXPLORATORY,51.30729266154687,Sedang,SUCCESS,0.0,0.9564235779484378,0.0,True,True,0,51.30729266154687,1,False Positive,True,0.04323891498090404,0.04323891498090404,1.0,1.0
+153,test,6.7,739,13,LITERATURE_SCENARIO_EXPLORATORY,51.16380194352347,Sedang,SUCCESS,0.0,0.961206601882551,0.0,True,False,1,51.16380194352347,0,False Negative,True,-0.10025180304249659,0.10025180304249659,-1.0,1.0

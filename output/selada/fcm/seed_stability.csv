@@ -1,0 +1,21 @@
+scope,feature,c,m,ARI_mean,ARI_min,ARI_std,valid_runs
+multivariat,ph + tds,2,1.5,0.43355410244175163,0.05592350406958609,0.4625011386368467,5
+multivariat,ph + tds,3,1.5,,,,1
+multivariat,ph + tds,4,1.5,1.0,1.0,0.0,5
+multivariat,ph + tds,5,1.5,0.7388651464765635,0.5689958299318153,0.1721102532303373,5
+multivariat,ph + tds,2,2.0,1.0,1.0,0.0,3
+multivariat,ph + tds,3,2.0,1.0,1.0,0.0,3
+multivariat,ph + tds,4,2.0,1.0,1.0,0.0,5
+multivariat,ph + tds,5,2.0,1.0,1.0,0.0,5
+multivariat,ph + tds,2,2.5,1.0,1.0,0.0,4
+multivariat,ph + tds,3,2.5,1.0,1.0,0.0,4
+multivariat,ph + tds,4,2.5,1.0,1.0,0.0,5
+multivariat,ph + tds,5,2.5,1.0,1.0,0.0,5
+univariat,ph,2,2.0,1.0,1.0,0.0,5
+univariat,ph,3,2.0,1.0,1.0,0.0,5
+univariat,ph,4,2.0,1.0,1.0,0.0,5
+univariat,ph,5,2.0,1.0,1.0,0.0,5
+univariat,tds_ppm,2,2.0,1.0,1.0,0.0,5
+univariat,tds_ppm,3,2.0,1.0,1.0,0.0,5
+univariat,tds_ppm,4,2.0,1.0,1.0,0.0,5
+univariat,tds_ppm,5,2.0,1.0,1.0,0.0,5

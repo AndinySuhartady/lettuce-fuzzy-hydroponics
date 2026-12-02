@@ -1,0 +1,7 @@
+feature,label_1,label_2,overlap
+ph,Rendah,Sedang,0.04121300447701206
+ph,Rendah,Tinggi,0.00017523091624062543
+ph,Sedang,Tinggi,0.0403609823010413
+tds_ppm,Rendah,Sedang,0.038963086268922476
+tds_ppm,Rendah,Tinggi,8.662575136158987e-05
+tds_ppm,Sedang,Tinggi,0.03123876488118812

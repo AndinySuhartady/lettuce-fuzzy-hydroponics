@@ -1,0 +1,12 @@
+Estimasi Gaussian: 2533 data latih, 636 data uji.
+feature  label         mu  sigma_base     sigma  sigma_factor
+     ph Rendah   6.120137    0.078466  0.117699           1.5
+     ph Sedang   6.399690    0.079454  0.119182           1.5
+     ph Tinggi   6.677174    0.076668  0.115002           1.5
+tds_ppm Rendah 460.922669   36.007392 54.011088           1.5
+tds_ppm Sedang 594.417633   38.546820 57.820230           1.5
+tds_ppm Tinggi 738.051250   37.553882 56.330822           1.5
+feature                          status reason
+     ph LOLOS PEMERIKSAAN KOMPUTASIONAL       
+tds_ppm LOLOS PEMERIKSAAN KOMPUTASIONAL       
+Referensi agronomis belum terverifikasi.

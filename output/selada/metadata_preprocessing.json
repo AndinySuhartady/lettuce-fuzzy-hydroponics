@@ -1,0 +1,19 @@
+{
+  "source_file": "lettuce_dataset.csv",
+  "rows_initial": 3169,
+  "rows_clean": 3169,
+  "rows_train": 2533,
+  "rows_test": 636,
+  "features": [
+    "ph",
+    "tds_ppm"
+  ],
+  "normalized_features": [
+    "ph_norm",
+    "tds_ppm_norm"
+  ],
+  "split_method": "GroupShuffleSplit",
+  "water_temperature_verified": false,
+  "water_temperature_evidence": "",
+  "random_state": 42
+}
